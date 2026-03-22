@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>이혜윤 — 웹 명함</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Outfit:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-pattern" aria-hidden="true"></div>
+
+  <main class="card" id="card">
+    <div class="card__glow" aria-hidden="true"></div>
+
+    <div class="avatar" role="img" aria-label="귀여운 고양이 일러스트">
+      <svg class="cat" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="fur" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#f4c98a" />
+            <stop offset="100%" stop-color="#e8a85c" />
+          </linearGradient>
+          <linearGradient id="earInner" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#ffb8c8" />
+            <stop offset="100%" stop-color="#f48fb1" />
+          </linearGradient>
+        </defs>
+        <!-- 귀 -->
+        <path d="M42 78 L28 28 L72 52 Z" fill="url(#fur)" stroke="#c97d3a" stroke-width="2" stroke-linejoin="round" />
+        <path d="M38 70 L32 42 L62 56 Z" fill="url(#earInner)" />
+        <path d="M158 78 L172 28 L128 52 Z" fill="url(#fur)" stroke="#c97d3a" stroke-width="2" stroke-linejoin="round" />
+        <path d="M162 70 L168 42 L138 56 Z" fill="url(#earInner)" />
+        <!-- 얼굴 -->
+        <ellipse cx="100" cy="112" rx="72" ry="64" fill="url(#fur)" stroke="#c97d3a" stroke-width="2" />
+        <!-- 흰털 -->
+        <ellipse cx="100" cy="128" rx="28" ry="22" fill="#fff5e6" opacity="0.85" />
+        <!-- 눈 -->
+        <ellipse cx="72" cy="102" rx="14" ry="18" fill="#2d2a26" />
+        <ellipse cx="128" cy="102" rx="14" ry="18" fill="#2d2a26" />
+        <ellipse cx="76" cy="98" rx="5" ry="6" fill="#fff" opacity="0.9" />
+        <ellipse cx="132" cy="98" rx="5" ry="6" fill="#fff" opacity="0.9" />
+        <!-- 코 -->
+        <path d="M100 118 L94 128 L106 128 Z" fill="#e07a8a" />
+        <!-- 입 -->
+        <path d="M100 132 Q88 138 82 132" fill="none" stroke="#8d6e63" stroke-width="2" stroke-linecap="round" />
+        <path d="M100 132 Q112 138 118 132" fill="none" stroke="#8d6e63" stroke-width="2" stroke-linecap="round" />
+        <!-- 수염 -->
+        <line x1="38" y1="118" x2="68" y2="122" stroke="#c97d3a" stroke-width="1.5" stroke-linecap="round" opacity="0.7" />
+        <line x1="36" y1="132" x2="66" y2="130" stroke="#c97d3a" stroke-width="1.5" stroke-linecap="round" opacity="0.7" />
+        <line x1="162" y1="118" x2="132" y2="122" stroke="#c97d3a" stroke-width="1.5" stroke-linecap="round" opacity="0.7" />
+        <line x1="164" y1="132" x2="134" y2="130" stroke="#c97d3a" stroke-width="1.5" stroke-linecap="round" opacity="0.7" />
+        <!-- 볼 -->
+        <ellipse cx="58" cy="120" rx="10" ry="6" fill="#ffb4b4" opacity="0.45" />
+        <ellipse cx="142" cy="120" rx="10" ry="6" fill="#ffb4b4" opacity="0.45" />
+      </svg>
+    </div>
+
+    <header class="card__header">
+      <h1 class="name">이혜윤</h1>
+      <p class="role">바이브코딩 초심자</p>
+    </header>
+
+    <p class="tagline">아이디어를 코드로 옮기는 연습 중이에요. 작은 것부터 함께 만들어가요.</p>
+
+    <div class="contact">
+      <a class="email" href="mailto:hyoonlee@gmail.com" id="emailLink">hyoonlee@gmail.com</a>
+      <button type="button" class="copy-btn" id="copyBtn" aria-label="이메일 주소 복사">
+        <span class="copy-btn__text">복사</span>
+      </button>
+    </div>
+
+    <p class="toast" id="toast" role="status" aria-live="polite" hidden>복사했어요!</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
